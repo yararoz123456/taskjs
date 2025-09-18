@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+</head>
+ <!-- 
+            header  = name + (Home + Contact + Links + Who Us)   : yes
+            section (height: 100vh , d-flex) > div (width , height) > btn [add task]  
+        -->
+<body class="bg-light">
+    
+        <header class="navbar navbar-expand-sm navbar-dark bg-dark text-light">
+             <div class="container">
+                  <a href="#" class="navbar-brand">Task <span class="text-danger">Magament</span></a>
+                  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#minu">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="minu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Links</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Who Us</a></li>
+                    </ul>
+                  </div>
+             </div>
+        </header>
+<!-- --------------------------------------------------------------------------------------- -->
+        <section class="h-100 min-vh-100 d-flex justify-content-center align-items-center sectiondiv">
+               <div class="shadow p-3 bg-dark rounded text-center divadd" style="width: 300px;">
+                     <div class=" d-flex justify-content-between">
+                               <button class="btn btn-danger" id="AddTask">+ Add</button>
+                    <a href="gettask.html" class="btn btn-danger" id="AddTask">Edit</a>
+                     </div>
+                
+               </div>
+        </section>
+     
+
+        <!-- ___________________________________________________________ -->
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
